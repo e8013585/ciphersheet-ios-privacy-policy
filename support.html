@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciphersheet for iPhone and iPad – Support</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1f2110; --muted: #5a5d42; --bg: #faf9f0; --accent: #5a6212; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #eeefdf; --muted: #c0c3a4; --bg: #14150a; --accent: #cbd36a; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; overflow-wrap: break-word; }
+  h1 { color: var(--accent); margin-bottom: 4px; line-height: 1.25; }
+  h2 { margin-top: 32px; font-size: 1.15rem; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  li { margin-bottom: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Ciphersheet support</h1>
+<p class="muted">Ciphersheet: Cipher Puzzles, for iPhone and iPad · Developer: Hasan Bayramoglu</p>
+
+<p>Ciphersheet keeps your puzzles on your device. It has no account and no server.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:hasan.bayramoglu.developer@gmail.com">hasan.bayramoglu.developer@gmail.com</a>. Please say which device and iOS version you use.</p>
+
+<h2>The ciphers</h2>
+<table>
+  <tr><th>Cipher</th><th>Key</th><th>What it does</th></tr>
+  <tr><td>Caesar</td><td>Shift, 1 to 25</td><td>Every letter moves the same number of places through the alphabet</td></tr>
+  <tr><td>Vigenère</td><td>Keyword</td><td>Every letter moves by the number of its key letter: A is 0, B is 1, and so on. The keyword repeats over letters only</td></tr>
+  <tr><td>Atbash</td><td>None</td><td>The alphabet is reversed: A becomes Z</td></tr>
+  <tr><td>Keyword Substitution</td><td>Keyword</td><td>The cipher alphabet starts with the keyword, without repeated letters, and goes on with the rest of the alphabet</td></tr>
+  <tr><td>Rail Fence</td><td>Rails, 2 to 10</td><td>The letters are written in a zigzag and read rail by rail</td></tr>
+  <tr><td>Columnar Transposition</td><td>Keyword, 2 to 12 letters</td><td>The letters are written in rows under the keyword and read column by column, in alphabetical order of the keyword. Equal letters go from left to right, and the last row isn't filled up</td></tr>
+</table>
+<ul>
+  <li><strong>Letters with accents and other alphabets.</strong> The ciphers work with the 26 letters A to Z. The first four leave every other character as it is.</li>
+  <li><strong>My spaces are gone.</strong> Rail Fence and Columnar Transposition only move letters. They leave out everything else and write capitals, so decoding gives the text without spaces.</li>
+  <li><strong>Decoding gives nonsense.</strong> Check the cipher, the key and whether the whole text was copied. The two transpositions need every single letter.</li>
+  <li><strong>The working steps stop early.</strong> For long texts they show about the first 60 letters. The result is always complete.</li>
+  <li><strong>How long can a text be?</strong> Up to 10,000 characters.</li>
+</ul>
+
+<h2>Puzzle sheets</h2>
+<ul>
+  <li><strong>Making one.</strong> Open Puzzles, tap Add Puzzle, and enter a title, a message, a cipher and its key. The sheet shows exactly what is printed.</li>
+  <li><strong>Hiding the key.</strong> Turn off Show the Key. The name of the cipher is always printed.</li>
+  <li><strong>Printing without the solution.</strong> Turn off Include an Answer Key, or print only the first pages. The answer key is always on its own pages.</li>
+  <li><strong>Sharing and printing.</strong> Open a puzzle and tap the share button. Print is in the same menu. This needs Ciphersheet Pro.</li>
+  <li><strong>I can't add more.</strong> The free version keeps 1 puzzle. With Ciphersheet Pro there is no limit.</li>
+</ul>
+
+<h2>Your data</h2>
+<ul>
+  <li><strong>Moving to a new device.</strong> Ciphersheet doesn't sync. Your puzzles move with a device backup or a direct transfer from your old iPhone or iPad.</li>
+  <li><strong>The Ciphers screen doesn't save.</strong> A text there is gone when the app closes. Copy the result if you need it.</li>
+  <li><strong>Deleting the app deletes your puzzles.</strong> We have no copy and can't restore them.</li>
+</ul>
+
+<h2>Ciphersheet Pro</h2>
+<ul>
+  <li>Ciphersheet Pro is a monthly or yearly subscription. It adds unlimited saved puzzles and PDF sheets to share and print, and removes ads. The yearly plan starts with a 7-day free trial for new subscribers.</li>
+  <li><strong>New device or reinstalled?</strong> In Ciphersheet, open Settings › See Plans and tap Restore Purchases.</li>
+  <li>Cancel or change your plan in the iOS Settings app under your Apple Account › Subscriptions. To avoid being charged after a free trial, cancel at least 24 hours before it ends. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<h2>Not for secrets that matter</h2>
+<p>Ciphersheet is an educational puzzle tool. Classical ciphers are not secure. Do not use it to protect passwords, money or private data.</p>
+
+<h2>Privacy and terms</h2>
+<p>See the <a href="./">Ciphersheet privacy policy</a> and the <a href="https://e8013585.github.io/ciphersheet-ios-terms/">terms of use</a>.</p>
+</main>
+</body>
+</html>
